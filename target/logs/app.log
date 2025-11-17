@@ -2742,3 +2742,39 @@ Session ID: dfd508cd34e234cc31af547a711d576c
 2025-10-15 17:30:17 [Test worker] WARN  ApiRequest - Response is 
 
 2025-10-15 17:30:17 [Test worker] INFO  ManagerController - ✅ Updated transaction 86 → status '1'; response code: 200
+2025-10-15 20:34:03 [Test worker] INFO  ApiRequest - Performed POST (multipart) api/v1/authentication/signup
+2025-10-15 20:34:03 [Test worker] INFO  ApiRequest - Response status: 201
+2025-10-15 20:34:03 [Test worker] WARN  ApiRequest - Response is 
+
+2025-10-15 20:34:03 [Test worker] INFO  ApiRequest - Performed POST (multipart) api/v1/authentication/signup
+2025-10-15 20:34:03 [Test worker] INFO  ApiRequest - Response status: 201
+2025-10-15 20:34:03 [Test worker] WARN  ApiRequest - Response is 
+
+2025-10-15 20:34:04 [Test worker] INFO  ApiRequest - Performed POST api/v1/account
+2025-10-15 20:34:04 [Test worker] INFO  ApiRequest - Body is {"currency":1,"accountPlanId":3}
+2025-10-15 20:34:04 [Test worker] WARN  ApiRequest - Response is 
+{
+    "id": 124,
+    "number": "00000000124",
+    "balance": 0,
+    "currency": 1,
+    "status": 0,
+    "accountPlan": null,
+    "accountTransactionLimit": null,
+    "createdDate": "2025-10-15T14:34:05.8991379Z"
+}
+2025-10-15 20:34:04 [Test worker] INFO  ApiRequest - Performed POST api/v1/account
+2025-10-15 20:34:04 [Test worker] INFO  ApiRequest - Body is {"currency":1,"accountPlanId":3}
+2025-10-15 20:34:04 [Test worker] WARN  ApiRequest - Response is 
+{
+    "id": 125,
+    "number": "00000000125",
+    "balance": 0,
+    "currency": 1,
+    "status": 0,
+    "accountPlan": null,
+    "accountTransactionLimit": null,
+    "createdDate": "2025-10-15T14:34:06.095845Z"
+}
+2025-10-15 20:34:05 [Test worker] INFO  WebDriverThreadLocalContainer - No webdriver is bound to current thread: 1 - let's create a new webdriver
+2025-10-15 20:34:14 [Test worker] INFO  WebDriverFactory - Selenide 7.8.1 / Selenium 4.30.0 / chrome 141.0.7390.76 windows

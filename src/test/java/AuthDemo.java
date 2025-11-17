@@ -14,9 +14,5 @@ public class AuthDemo {
         AuthStrategy managerToken = AuthStrategyFactory.getStrategy("manager");
         IdentityController identityController = new IdentityController(ConfigurationManager.getAppConfig().baseUrl(), managerToken);
         ManagerController managerController = new ManagerController(ConfigurationManager.getAppConfig().baseUrl(), managerToken);
-
-
-
-
     }
 }
